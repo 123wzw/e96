@@ -1,0 +1,12 @@
+{
+  "name": "device-simulator-service",
+  "version": "1.0.0",
+  "description": "Device simulator with rules engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
